@@ -707,9 +707,9 @@ docling-core==2.103.0 \
     # via
     #   docling-parse
     #   docling-slim
-docling-ibm-models==4.0.3 \
-    --hash=sha256:509e89af75e06b48500977dca11ecb6022e81b1526c90dd54587a60ccc82bdb6 \
-    --hash=sha256:82c6c6ad6622aa9e58c4d745c26fba12eef54927f32d44f21f24bcb5be5464ff
+docling-ibm-models==4.0.5 \
+    --hash=sha256:76790479dd6439b6240e1e6fae30038f1dd9c975d45413dff9ab8267e8ebbdc3 \
+    --hash=sha256:7fbeb513e2a8d59b03e799711d90ab2f7821c8c07b7415bf5a61542d50b31bed
     # via docling-slim
 docling-parse==7.22.3 \
     --hash=sha256:100e9c320e199343cd7bb03a816956e578109dd53d76cc72ecbd9d9e89954dc6 \
