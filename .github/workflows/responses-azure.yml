@@ -28,7 +28,7 @@ env:
 
 jobs:
   check:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     outputs:
       enabled: ${{ steps.check.outputs.enabled }}
       models_json: ${{ steps.models.outputs.json }}
@@ -63,7 +63,7 @@ jobs:
   test:
     needs: check
     if: needs.check.outputs.enabled == 'true'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     environment: release
     strategy:
       fail-fast: false
