@@ -2933,9 +2933,9 @@ pylatexenc==2.11 \
     --hash=sha256:305a072a99ce736246049c9da05841b9d718c0f7ea8888f5f596cf15cb621053 \
     --hash=sha256:e78e7391d6c104f1ed150e21cfaa58016cdb50aa54406a2eecb793649ffdfdd0
     # via docling-slim
-pymilvus==3.0.3 \
-    --hash=sha256:b487f0150be8af86e3caea53148d7ea9466650d99820a7b6e588d36de1387e42 \
-    --hash=sha256:d439c039861e753841a0809825602cfb4f146d593f4479d83a3402b738e5968f
+pymilvus==3.0.4 \
+    --hash=sha256:72bcfb5abed1bcbf6b7633bf20456435c301726c4060e014f73f84adfd76c203 \
+    --hash=sha256:a6a79837926cac05189d3930f6c40eec217dce75def3d4d89414fd0c130ec603
     # via
     #   -c distribution/constraints.txt
     #   -r /tmp/requirements.txt
