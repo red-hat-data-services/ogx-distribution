@@ -1784,22 +1784,22 @@ opentelemetry-distro==0.65b0 \
     --hash=sha256:0e15bb1a54c638e6c361bc66bc43e9de9ead442e1ae06f8099a2c1d27b6ef845 \
     --hash=sha256:e2fef26fdf72978ab172530c13338aff367edae41ae8d90b7f6133efedde10ab
     # via ogx
-opentelemetry-exporter-otlp-proto-common==1.44.0 \
-    --hash=sha256:9a9fe61bba73d802904bc989f1d6b4a7b1ee40f06c40e98d6f85af65aaebb694 \
-    --hash=sha256:dc87a5a5bc58f149a56d1547e4691588fa12994cdc3bc039a694ccb3375862ac
+opentelemetry-exporter-otlp-proto-common==1.45.3 \
+    --hash=sha256:5ddb45dd134ed63078f04f687de87959d20f8933248530f607b5e2d6fc6530c7 \
+    --hash=sha256:6e063da136fe9a1df233eebcb528146c09c887d7e3a17df3c60c68d7d3dca3d3
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-grpc==1.44.0 \
-    --hash=sha256:40d1ae9e03fcc36de3cbac610cc99f35894938bff9cfd90fc4ec68bd85448463 \
-    --hash=sha256:6a1a645ea182a2f59440c51fa8301d309f3324a8f9d65f8395584b064b67ee4e
+opentelemetry-exporter-otlp-proto-grpc==1.45.3 \
+    --hash=sha256:4f81254adc85c63a2119477483c49b1fdaaaa01f42391d6850273bae6424d69f \
+    --hash=sha256:636cc0eea9e89e747e555e47a36f5f32e0ed15d331b7e16df4f4e53a197ad378
     # via
     #   -r /tmp/requirements.txt
     #   ogx
     #   ogx-api
-opentelemetry-exporter-otlp-proto-http==1.44.0 \
-    --hash=sha256:838592fce774c1c8bb7b9a0a7facbfa82e17be5a8a4e94cef10cb84ae026bae3 \
-    --hash=sha256:c633d7270ad6b57cd4cfbe8b0007a9e2e7c0cb50bd6c50fe2a7b245f721a09d8
+opentelemetry-exporter-otlp-proto-http==1.45.3 \
+    --hash=sha256:47ab5cfa0957f9fb606c02700d32fb7d76c93a95ed2a4ed3acacb477ff5743d6 \
+    --hash=sha256:d1d2a4eacd8c68de8c884ec90c6980e69c8dd206b9bf0c82356adee47e26f936
     # via
     #   -r /tmp/requirements.txt
     #   ogx
@@ -1938,16 +1938,16 @@ opentelemetry-instrumentation-wsgi==0.65b0 \
     --hash=sha256:af23e6686c7cd2abcd7d14ac03fb7e3b438273eb2d54a8f8dc401dc71bc52a9f \
     --hash=sha256:d4a62ae98667ddfe04fe538c3c54abad538feb8c9c7a407ba19f016e1ce4a89a
     # via -r /tmp/requirements.txt
-opentelemetry-proto==1.44.0 \
-    --hash=sha256:898b155a0e1557afd867478fb6158e8122a46329ca0bb8dc53cc55e98f017f56 \
-    --hash=sha256:c547a79c2f8c0c515d31509154682e5921c7cfd5ca67b70e1f9266e2c3e103f3
+opentelemetry-proto==1.45.3 \
+    --hash=sha256:2d73eba02afff4d353d07b6c185762cdbf7af8376dd9a6674296e32a9992e6d2 \
+    --hash=sha256:5dcb9235a521ad06cdcf0931aa4c2bd51e620967925b567311a92180b79c9b49
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.44.0 \
-    --hash=sha256:cebe7f65dc12f26ead75c6064de12fd2a9052e5060c0272d402cfa203aae123b \
-    --hash=sha256:df081c4c6bcfdb1211e3e86140376792643128a25f8d72d1d27675936e7e96ad
+opentelemetry-sdk==1.45.3 \
+    --hash=sha256:0d6b4bbcdbc9ef2c1bda5dfcbdd7a57e9a7d2ed36318e31ac7df48bfb46f235d \
+    --hash=sha256:59c446f0e5468b6b009abc6b256514a19fab8f1e57c876b21f7576392979c37e
     # via
     #   -r /tmp/requirements.txt
     #   ogx
