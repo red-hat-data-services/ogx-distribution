@@ -160,13 +160,13 @@ beautifulsoup4==4.15.0 \
     #   docling-slim
     #   markdownify
     #   markitdown
-boto3==1.43.115 \
-    --hash=sha256:6667a0c21d48dc125dbba88444bc8a601ce881a99341a0e6169f9333898e620d \
-    --hash=sha256:c0f35e5f9cdf0edb365195e306d5586d3970b224660a11a87a4ec361ec3d7168
+boto3==1.44.17 \
+    --hash=sha256:80d1c0e1df3194d3c4ef1cddec3eaa9a1cb05ac8b3d71f4551ee817334c6ca3a \
+    --hash=sha256:ecd7ced3f141b2cbab6cfcf57184f6e4c1ce80983df2c0a89af6bf7902934caf
     # via -r /tmp/requirements.txt
-botocore==1.43.115 \
-    --hash=sha256:9ceda640c868bc15f5399129e8cfdef8cbb4b350e8a99547c9b5f477cfb9619a \
-    --hash=sha256:aa4d9c4e7ef99988b7347e0cd276ba84e1eb1625510557b0e36cd57ecb19bbf2
+botocore==1.44.17 \
+    --hash=sha256:3e1356f17ab45d2db18a34bfbf0a7830cd7997c30ef6e54d760d3eec58f49fcf \
+    --hash=sha256:baea5535b4dbfd2fadfaefcfadffa55846f6884f6284f489787b874c97f0a89d
     # via
     #   boto3
     #   s3transfer
