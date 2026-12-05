@@ -170,9 +170,9 @@ botocore==1.43.115 \
     # via
     #   boto3
     #   s3transfer
-cachetools==7.2.4 \
-    --hash=sha256:4cfbebf3eec4040d2073b19c460511ad47eef7b852dbf9a0d385099b4dafa31e \
-    --hash=sha256:e0203b04b75fe13e62098eeb5b2018c4eb1a14c04e2b5b450e70db3ee7e92ec5
+cachetools==7.3.6 \
+    --hash=sha256:19ffdb620f3bca019c2d504537644053200307889a2da225ce7bc1ab769ab309 \
+    --hash=sha256:93d62f8014df81de88139ebf3dff42534e0d448f69369d1817d9f4eca11f0162
     # via pymilvus
 certifi==2026.10.19 \
     --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
