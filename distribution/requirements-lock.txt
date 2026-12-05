@@ -1622,9 +1622,9 @@ magika==1.0.3 \
     --hash=sha256:ad3216012f6dd337be34c23ae3dfab36f0623bc62fbfb329f9a1852c9ad40304 \
     --hash=sha256:de9af9c96892e610eefc920cca9e71179661d39d9d1d7acc1f28f357bcc8805e
     # via markitdown
-mail-parser==4.10.0 \
-    --hash=sha256:2099f2620462342effe87aea7c6062cb87ddf8bdd05f1f718d5315d4476a4b75 \
-    --hash=sha256:8c6939e83d9b7d3fc153720fc49d876534de4a5d40bfee06730ef173052496f2
+mail-parser==4.13.0 \
+    --hash=sha256:68bf1252b58f244a4287d3eeef5e7be28f0a5944db233910b61594e36128de70 \
+    --hash=sha256:c8035b4278b240b830465626b0aa8e744222672abb7ec4e854b0fecb49a9fbcb
     # via docling-slim
 mammoth==1.13.0 \
     --hash=sha256:b359bee7bc00caba47dacc64286928133dd947917bab852eea01d0c8d8997296 \
