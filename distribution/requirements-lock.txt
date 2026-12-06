@@ -4429,9 +4429,9 @@ xlsxwriter==3.3.1 \
     --hash=sha256:0867761912cceac76f97ffa76eeda18c623ae9217f601be8512f55b1af4bdb6e \
     --hash=sha256:8e2c89e59d733fe59e112317218c64fbbc276d90a8c144ebd6f7fa15e7ab184a
     # via python-pptx
-youtube-transcript-api==1.2.5 \
-    --hash=sha256:5e750bd1bac188c1b4afeaf20464ba4dd7a5fb05617f48463f9faa5bace683cc \
-    --hash=sha256:e79323bcb2daebed25773fef51a8dd10fee2ff39fb5993dccbe060470d6721ea
+youtube-transcript-api==1.2.6 \
+    --hash=sha256:5a31850bdf394ef3679c0356d681053e6f96d79fd93febdb9c8e32e69bd741a1 \
+    --hash=sha256:64d7229a1804cb217dc968e5388d178db59adb92c091867eb4b86f0a845d4fd5
     # via markitdown
 zstandard==0.25.0 \
     --hash=sha256:011d388c76b11a0c165374ce660ce2c8efa8e5d87f34996aa80f9c0816698b64 \
