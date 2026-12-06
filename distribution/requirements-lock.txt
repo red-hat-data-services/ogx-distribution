@@ -735,9 +735,9 @@ fsspec==2026.6.0 \
     # via
     #   huggingface-hub
     #   torch
-google-auth==2.56.2 \
-    --hash=sha256:c8270ea95b2697b74e3d8438ae9c5b898e38b623b915c7b5c5635921e7de68a6 \
-    --hash=sha256:e28f103ca8091fb7012b99c44243d7366c29863713b8e34a220c3322b7a07051
+google-auth==2.63.2 \
+    --hash=sha256:8852a13253101ef232337e143f1b1cf6d8e8c7b6c445bf72c08ed982063f1708 \
+    --hash=sha256:e9617f32e8483af38e8b01391ad0757b82d4b6208622c029285dbc3b050141c4
     # via google-genai
 google-genai==1.75.0 \
     --hash=sha256:56bac3991b311c93f980c0a2abcd287b672146905df1fbd71c92ed633d5a07cf \
