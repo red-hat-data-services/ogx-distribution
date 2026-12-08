@@ -2,29 +2,30 @@
 #    uv pip compile --constraint distribution/constraints.txt --python-platform linux --python-version 3.12 --generate-hashes --config-file /dev/null --default-index https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8/simple/ --emit-index-url /tmp/requirements.txt -o distribution/requirements-lock-konflux.txt --excludes distribution/requirements-excludes-konflux.txt
 --index-url https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8/simple/
 
-accelerate==1.15.0 \
-    --hash=sha256:403a7d6f851e7f05e80840d3cc65f793cb9c397d073be7ce8a7e1dc0d3776494
+accelerate==1.16.0 \
+    --hash=sha256:33a769d14e72d131b4ac516e73e58f88c2d3bc0568f48d62e52248bc5c61a120
     # via docling-slim
 aiosqlite==0.22.1 \
     --hash=sha256:644739905d11ebaf937794e59b64ab47b81632c0c53ff0dd82a44e0f22b5d8af
     # via
     #   -r /tmp/requirements.txt
     #   ogx
-annotated-doc==0.0.5 \
-    --hash=sha256:6060b21cc31c7caecc01f9b833fe49d81294c14e1fcc80362546126939167155
+annotated-doc==0.0.7 \
+    --hash=sha256:232bb774c864be5c99b3424d19d7d0dc2410ae16fa14e989283bffdce05dfefd
     # via
     #   fastapi
     #   typer
 annotated-types==0.8.0 \
     --hash=sha256:20c363a73ef38607a829a6697a8d43dfb355b71bdd2d3f2fe03e0a4f5c53b7be
     # via pydantic
-anthropic==2.3.0 \
-    --hash=sha256:02bb19d5d6a7bf2d1d5b83e1ae9e4a92bf4098e8d5988c590c2da61864cb248b
+anthropic==2.17.0 \
+    --hash=sha256:9d61b62b90062df16fc54f71da16a95360571a8598b696185db3e717d5f2c08c
     # via -r /tmp/requirements.txt
-anyio==4.15.1 \
-    --hash=sha256:1f6751f9810365d0ba4a86133a026db60c1f7f4054925e5ca6ee9b78a69cd748
+anyio==4.16.0 \
+    --hash=sha256:fc71b86c5725b658b4ed7b3c9675c1487c8a09398be78357d3ae3c9bae2c9a97
     # via
     #   anthropic
+    #   fastapi
     #   google-genai
     #   httpx
     #   httpx2
@@ -48,40 +49,25 @@ attrs==26.1.0 \
     # via
     #   jsonschema
     #   referencing
-azure-ai-contentunderstanding==1.2.0b3 \
-    --hash=sha256:35588b4450328d9f2a04969575181ebb69d6e8c0da289dee11577cc8b2614021
-    # via markitdown
-azure-ai-documentintelligence==1.0.2 \
-    --hash=sha256:20de4e53c429920ec339098dba24cbb842cfd8e212fd458bf1c8474ae29cfa0c
-    # via markitdown
-azure-core==1.41.0 \
-    --hash=sha256:43e760578d3c48bdc3d15ac399e5d1cb390c50be48a0ceaacac074c93a21db1d
-    # via
-    #   azure-ai-contentunderstanding
-    #   azure-ai-documentintelligence
-    #   azure-identity
-azure-identity==1.27.0 \
-    --hash=sha256:b54f3e15c47797c74d4fb2fc89b5c67bd2ab5b174413b0142b28ec254934ca78
-    # via markitdown
 beautifulsoup4==4.15.0 \
     --hash=sha256:77680c0dcb3dcd496c20ced477582e2f9c307ec5b9b73dcc8e5acc7e8f65d8ee
     # via
     #   docling-slim
     #   markdownify
     #   markitdown
-boto3==1.43.123 \
-    --hash=sha256:46239c35f490f83cb9135f450a159cba896917120cc82fec2426e5828e36918e
+boto3==1.44.19 \
+    --hash=sha256:212034077a18feae885a3aba86e51e1ab7ba441899e2c6c1d174c392e1930ec2
     # via -r /tmp/requirements.txt
-botocore==1.43.123 \
-    --hash=sha256:35337341d7e96bacb963a80c801e0e4c16f13341d55b65652708d530bb12a344
+botocore==1.44.19 \
+    --hash=sha256:fedba44265941f43dbb16f6180bfc5d69b2079e34e842666c8bb36070ffe7647
     # via
     #   boto3
     #   s3transfer
-cachetools==7.2.7 \
-    --hash=sha256:bf79697a3fad62c44e9248b11d8770c8ca247c9dd051bb170f7a22e09feda030
+cachetools==8.0.5 \
+    --hash=sha256:cf2ebfcf1489368800a843cad78a88df704138b5fe0fa5a4f397c6d8e33493dd
     # via pymilvus
-certifi==2026.10.23 \
-    --hash=sha256:80cb263324c8d8cb1f4b3242205e0aaba63a4f61b2023cec54983608f1a2f3bb
+certifi==2026.11.20 \
+    --hash=sha256:d5fce327220d9254c16d7d87f51c62f5a4e4a89bc99a199b087837179ca907f8
     # via
     #   docling-slim
     #   httpcore
@@ -97,21 +83,21 @@ cffi==2.1.1 \
 chardet==7.7.0 \
     --hash=sha256:13f5725216e2c9a62a1e5456f7dca6d64e99ba17354fae91fde1208ae6d5d0bb
     # via -r /tmp/requirements.txt
-charset-normalizer==3.5.2 \
-    --hash=sha256:90955d1179ab190ee1c9a9670cd36cd19077b6d0ff565c4a8a086a6dfe258174
+charset-normalizer==3.5.3 \
+    --hash=sha256:a4eea72fbab349658f7dcd0433dc7ce358e0649224d5fb753eaf0f1afe3828ca
     # via
     #   markitdown
     #   pdfminer-six
     #   requests
-click==8.5.0 \
-    --hash=sha256:858e592c4a1bdf1453cda018d442df83b8fb40707cfc39aa442869a3b0680dd8
+click==8.5.1 \
+    --hash=sha256:78e321eca9b64e3feab6295a7844d76c7b69f10a4049163c8013b1524e7322e2
     # via
     #   huggingface-hub
     #   magika
     #   python-oxmsg
     #   uvicorn
-cloudpickle==3.1.2 \
-    --hash=sha256:61e739b078e5be0694878bb530e91781a5de84833e6ed4f20c24efa275631ab9
+cloudpickle==3.1.3 \
+    --hash=sha256:57a4026c6412bf90202df570d84f98c430e39e6edcf58a08549d4a38446ac92d
     # via joblib
 cobble==0.1.4 \
     --hash=sha256:daf705726911cd8d5d4fae2db8d9ef9ea58472bc543b42d2ee5e8f29bb28ecd3
@@ -125,15 +111,14 @@ contourpy==1.4.0 \
     --hash=sha256:c9d54091cf5123733cc0249c4538a4b8716f6ddcb0c3d1ea4215381ceea8f77d \
     --hash=sha256:e91f7324600c3e54312a794f78abf05c26df9faf9d383b7ebd89005a314058b9
     # via matplotlib
-cryptography==50.0.2 \
-    --hash=sha256:1d7ac7d8ebbff2ca406c6089e1f0d62933ed0ac283c05bc4a86b75a90356489a \
-    --hash=sha256:4e3b6d1649c641286df719f09f49960d0be499dfd502c916e156144fc2e5c522 \
-    --hash=sha256:e5097277695b839c7d2051ff52a127bb9c5d9d5d1454438c7275599fab83b7a7 \
-    --hash=sha256:e85e81c317f2b77bb0035a09de7a28e3eed14bfa504b109842c0e56d78ab5114
+cryptography==51.0.1 \
+    --hash=sha256:59f2289c118d3483281f9e60fd2117d95dd20d6ec1a2e1db776473db842cde14 \
+    --hash=sha256:7ca44a06e56d42050d562ae8872a2f22b73e06c2c29cd6c003e92f6781f0691b \
+    --hash=sha256:c6110d62267ef70f7efae550d5a3212ad67e74eff947e3a6e498ef9d701ea75b \
+    --hash=sha256:c6c267504311521b585fe0f05fb61e3c9fc2d6fdb56db5601d67b71b5866e1f7
     # via
-    #   azure-identity
     #   google-auth
-    #   msal
+    #   jwcrypto
     #   pdfminer-six
     #   pyjwt
 cycler==0.12.1 \
@@ -152,31 +137,33 @@ dill==0.4.1 \
 distro==1.9.0 \
     --hash=sha256:683556d8f500bcf962c012ddf7e526b7beea6e010df5e0d9f056bec0b4b835de
     # via google-genai
-dnspython==2.9.1 \
-    --hash=sha256:8c76fe64e871eaf5cc02187c0666309b754b6fef15922640bc468fbf0c68bc5b
-    # via pymongo
-doclang==0.8.1 \
-    --hash=sha256:5234d59dd963ce110ad240c49f6d70abacf339bb359e2f0b05a6e4e3c19574d1
+dnspython==2.9.2 \
+    --hash=sha256:cd4a8fa8aed4e43855dced081a7e7caf08ae57daf75e561ec99f1112d8603bc2
+    # via
+    #   pymilvus
+    #   pymongo
+doclang==0.10.1 \
+    --hash=sha256:5f4e9f4536f0e8824358ba37f2825476fbea3b6dc38255ed6603f2c5d40f77bf
     # via docling-core
-docling==2.145.0 \
-    --hash=sha256:41dd43caa376d70be59acb3c391c36b1b5d989640effab50c15a492e51b99a6c
+docling==2.156.0 \
+    --hash=sha256:869daa152bc39ca4823d792800dbf2ab39b9a55d6fdd9aed5784f94d0ac1a774
     # via -r /tmp/requirements.txt
-docling-core==2.105.0 \
-    --hash=sha256:29dde463e9a7b0cf43f4a59c8267b03d3e754454cd2466b8eb3e082098b2cfb6
+docling-core==2.109.0 \
+    --hash=sha256:4a8f7bb04d2fa21269007db3163f30c19aaadd0a11905cc155191ee50c022e4c
     # via
     #   docling-parse
     #   docling-slim
-docling-ibm-models==4.0.4 \
-    --hash=sha256:83588c6e9eb1bab87da20360c6cbebb21623e649da571e6d2ee22b211892f68b
+docling-ibm-models==4.0.5 \
+    --hash=sha256:c9cef4cf93608c56e89f6056b02510172ff86614c3e635e6cbb99d9fc5b3cd1a
     # via docling-slim
-docling-parse==7.23.0 \
-    --hash=sha256:29248ed5827767974fac20a6a3d9b8f7f0eff8fc03b9093ef27dbe4f081a574b \
-    --hash=sha256:2ea792094c2b479cfc21e7be0dfe42db95a97683212c1b8b77b74b3f3a57d532 \
-    --hash=sha256:4503694607a0d1e4dd7b28c052093753967b5ee2a864d420bcbdbd07ae807212 \
-    --hash=sha256:56b673c64239d38035cd0f13ac729f9a9468d89bcc08f19c9504d160769e57a9
+docling-parse==7.28.0 \
+    --hash=sha256:66ee6ca91ae74a92b311d0230f94e242ccc2c0ea65bfb0fc5c32730c40b131b5 \
+    --hash=sha256:8389e8bd4bd509a5dc73f70f615c051ae38289ad70b7a36afc88687353acfe4e \
+    --hash=sha256:9a3065963bd3e6eb72f0e02a8fc06d57fea500b0651c13aa145f262c30386e19 \
+    --hash=sha256:ddfebbd86794ef53cfaa5a25bea47156ef06569f7c7bd06301b5c2c3ce257202
     # via docling-slim
-docling-slim==2.145.0 \
-    --hash=sha256:cffef0983f0f52036e8a1f3d29ebab73bb66c6fdb2790c32933aabeef1c38c1a
+docling-slim==2.156.0 \
+    --hash=sha256:6d064a1c504760903950372d9d7a91aab463cdc0652725a309741a8678de3ff2
     # via
     #   -r /tmp/requirements.txt
     #   docling
@@ -197,17 +184,17 @@ faiss-cpu==1.12.0 \
     # via
     #   -r /tmp/requirements.txt
     #   milvus-lite
-faker==40.44.0 \
-    --hash=sha256:d1038dc751fde336176ad3827a131c79ca2821ac542ae29bffcfc60039c209fb
+faker==40.69.0 \
+    --hash=sha256:e180b0c268bc03082b5c731bd0b9d93535d6dc592535da6bfdff513cd7888503
     # via polyfactory
-fastapi==0.162.0 \
-    --hash=sha256:dce14dc0a2b58c77dddd03c489581c197f33241b80b6bfd2295e8093c30808a4
+fastapi==0.165.1 \
+    --hash=sha256:7ddfdc6d4bc70f48fa33dd2b289eea9d64c6c5fa6a356e02ec14f58de793f564
     # via
     #   -r /tmp/requirements.txt
     #   ogx
     #   ogx-api
-filelock==4.2.5 \
-    --hash=sha256:b28bcc0fb8f103420cccd2bd91ba4bc71f8be5451d716d3bd46e8a8b9fa99bd1
+filelock==4.3.3 \
+    --hash=sha256:b345f0d18cb04cd55325df599fd7a54998643f40b275cbb4881814e5e4f67195
     # via
     #   huggingface-hub
     #   torch
@@ -220,8 +207,8 @@ fire==0.7.1 \
 flatbuffers==25.12.19 \
     --hash=sha256:370180f0c41a4bacdd05b51248dd43ad2234b2dd9363ac4eeab7d808d6ca8e84
     # via onnxruntime
-fonttools==4.68.0 \
-    --hash=sha256:e673024f6d2d1fa64926c7bc8d8ff2171e2efd667c0af6a033452d210323bf6b
+fonttools==4.69.1 \
+    --hash=sha256:00f74cd92b117e7871c1ebe53e9c92fe276e48ce69497829e53cffd761d20aee
     # via
     #   -r /tmp/requirements.txt
     #   matplotlib
@@ -230,8 +217,8 @@ fsspec==2026.9.0 \
     # via
     #   huggingface-hub
     #   torch
-google-auth==2.62.0 \
-    --hash=sha256:bbd3cdda6938c2a20b1ba7e2f0db32922366b07f2e27e36f4ebf021fa931a7a2
+google-auth==2.63.3 \
+    --hash=sha256:9e8ad5c77bf1605e6ac2bea7174a7a68b465d2ea25078ebcd2b14aab7fb73c5c
     # via google-genai
 google-genai==1.75.0 \
     --hash=sha256:068acc009ae7e4577782cdbd1bb1e9ad75faae1df2f56182ddcd77e94b0b181b
@@ -247,11 +234,11 @@ greenlet==3.5.6 \
     --hash=sha256:ce2cbe290ab0d96fc704bee82afaa2802be66f735ddae5c5db720741351fda1b \
     --hash=sha256:d5d483c8da5b30438fb8707b391a626787ba84051deb5642503c00f37d01474d
     # via sqlalchemy
-grpcio==1.85.1 \
-    --hash=sha256:7569d78a2bd19563be0f0776c66319b924b507ea072c4be2b5d1dd247ca0dfa6 \
-    --hash=sha256:a39e07c6596a9ea2af5db0c0c8319dbc69064d290ba0ae89a7d16ffc0f738ad9 \
-    --hash=sha256:a54cda55af23afdbc923550ae7bbb4965e8dba713cb3dbb2b07cd053446fd0ae \
-    --hash=sha256:be9304d431809f361e8463db406715a81f9b58089f7bb1dc5746583ef17721a1
+grpcio==1.86.0 \
+    --hash=sha256:02917c53673cc8574a9327f789f896b54382e8c5ef5a00b9ba7a4be3c192f8cf \
+    --hash=sha256:78d9e0d645d1942fcc0d53212d6f11bbfc1b9d205cda8c63a3bb89909b1e9cf7 \
+    --hash=sha256:8905fccbe711ed5bf1083577d3ecdac6520fbef8627ef3c68d8e3e52437b70df \
+    --hash=sha256:eee76377c2a9305b9796e45e13cffe657cde6c639a497b34ba2f134182fdbfc3
     # via
     #   milvus-lite
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -278,61 +265,57 @@ hpack==4.2.0 \
 httpcore==1.0.9 \
     --hash=sha256:b59e28c75717c4fcae87682302106837ff0b75ed1c598445cf21e50068bea322
     # via httpx
-httpcore2==2.16.0 \
-    --hash=sha256:b6a9375275b711211e0f76ab4e285b939c253410be2fcb653a35af57a73ba77e
+httpcore2==2.18.0 \
+    --hash=sha256:554964d4c291404bd1d7c7bd3ebbcc0d06b8acd1ca95a4eaa3bbc4b52f9458b8
     # via httpx2
-httpx==0.28.1 \
-    --hash=sha256:be1d92ea099c115bb7171e2efc5f89a2269886f986c9185144861c675e116220
+httpx==0.29.0 \
+    --hash=sha256:fd6b01b0e100daa0fcf6917576b427ba0684d1d08702e96ab709a9d4412dcba4
     # via
     #   -r /tmp/requirements.txt
     #   docling-slim
     #   google-genai
-    #   huggingface-hub
     #   mcp
     #   ogx
     #   qdrant-client
 httpx-sse==0.4.3 \
     --hash=sha256:9f990cc13082ab50e3570028593abf85ff0d27f4e2be24d964a732ed0d49cd9e
     # via mcp
-httpx2==2.16.0 \
-    --hash=sha256:4120697d7b792a5ae7a06a0a78a2938e7ccfe2ab047e05db4dff24759de81ff6
+httpx2==2.18.0 \
+    --hash=sha256:fd90c9020144f4c8aea35bc6bd81fe0dd63aa215376b6540a4a47fb72f048674
     # via
     #   anthropic
+    #   huggingface-hub
     #   openai
-huggingface-hub==1.33.0 \
-    --hash=sha256:64651b2d3e6ce696a0f5b7ed7dd935f535798dc9ee5d121e65de33902146eca2
+huggingface-hub==2.6.0 \
+    --hash=sha256:d09ec83dc494ee5f2fbb0fc854280672e49bd89de94922ed85dae32d1c845a93
     # via
     #   accelerate
     #   docling-ibm-models
     #   docling-slim
+    #   kernels
     #   sentence-transformers
     #   tokenizers
     #   transformers
 hyperframe==6.1.0 \
     --hash=sha256:ffc17cba64f162b035994fb9bd30e0dd5989d04432fbcb0391c83f9f15741f6f
     # via h2
-idna==3.20 \
-    --hash=sha256:bb67d9126ac16582e40e6422145eb4cc85d14aa0d378422c78e20ed8dff0ef57
+idna==3.21 \
+    --hash=sha256:a08890b3977c181569623f5536d3a24bb43331add651a24dce6777b75ed8d14a
     # via
     #   anyio
     #   httpx
     #   httpx2
     #   requests
-isodate==0.7.2 \
-    --hash=sha256:ae0f301da334afa249cc3f9a3d06b78d983ab649da195fa33e936115f2cd3830
-    # via
-    #   azure-ai-contentunderstanding
-    #   azure-ai-documentintelligence
 jinja2==3.1.6 \
     --hash=sha256:f3610ab9c1e7c93cb3b1ee55afb34bc4cf3115954444b2b1bd8846d5d08ea9f1
     # via
     #   ogx
     #   torch
-jiter==0.18.0 \
-    --hash=sha256:4d963d4b8396cb29f8c0dbf7c7560a25d6b7afca001feb49375b0dad7210be47 \
-    --hash=sha256:8ec0e0247da23411da1a10222042499cd7c1447ad66bd407c862b77a50b823ff \
-    --hash=sha256:bd2a0380c3ff1f9eaea6c1fbcb2a991fd17e1993e72f2ae38c00b0e850a8737d \
-    --hash=sha256:e368a24132bbc6bc57fe6ecb6026d989f17fe6df208d8f0551edb1f47d8a18ad
+jiter==0.19.0 \
+    --hash=sha256:0156faf04f49f426548fda3758a5f484595488deef12697002a01d8667b4a082 \
+    --hash=sha256:7b05f8e168d5ea8ba2a30eea5c1d6853026e0298b541d2a7694f7b4d7153f3f6 \
+    --hash=sha256:987729901dc0d01d15dedf35dc267e9c90ef07626cbc75293f1356d34e03c6ac \
+    --hash=sha256:d922eefd27bbad1d1c846e6049658433122e25f835c8ba4e1d121e1eb3310d36
     # via
     #   anthropic
     #   openai
@@ -357,6 +340,15 @@ jsonschema==4.26.0 \
 jsonschema-specifications==2025.9.1 \
     --hash=sha256:b7e8d9e31ac4eb1d0534fc8f53ea4688bee48820dfc9d07b7ad71ef0c274cfae
     # via jsonschema
+jwcrypto==1.6.3 \
+    --hash=sha256:25f2bf5c2bacf919b2fec92f02bbde6943b2b0a32552f7114c6af5c6048c22a3
+    # via ogx
+kernels==0.19.1 \
+    --hash=sha256:09d914ae0054328b8dec6e27516b9f19a6be587925eb3785460c2279a2b74f3e \
+    --hash=sha256:4fe12535962c399aff428568a27ad094b93531f2322837b4982322863b44f9b4 \
+    --hash=sha256:6967aea304c629de7542b1a7add8818bb4fbaf87b3cefb56282a9bbf7ebb0b83 \
+    --hash=sha256:7fb33c4cee6d64e072900a17d2f4321093a30bcca4dfa4b4a3796eaea346ea93
+    # via transformers
 kiwisolver==1.5.1 \
     --hash=sha256:662dd3b38d7333071948fbd8a5872828d67db1daf51f7f83328cafebbf04d9e7 \
     --hash=sha256:7c1beaebb0302b5e57b6c49056b1294a77a59b3bbcec6b631cbd48cb56af8694 \
@@ -369,11 +361,11 @@ langcodes==3.5.1 \
 latex2mathml==3.81.1 \
     --hash=sha256:b10fa48790fc216098e1ea107b8e1997bb078005f4ace111be6c6360d8109498
     # via docling-core
-lxml==6.1.3 \
-    --hash=sha256:4e85cc5673f5ee570701494330145a375f73b7217bf68d2f8fbdad20fdf4d740 \
-    --hash=sha256:92bd11d99fae57f1ba05c1583f9bbc288a29e6c87dc5ba7a92fe8a8fbd7f4a1f \
-    --hash=sha256:a08208ef197730781c8715a3a202a3dc89e087b893aa8154cdd43d95d1bc2c91 \
-    --hash=sha256:a0e7507e9c6b0ff1187df722ad5982f4e0b9b7daacbabd44650ca02b13b03cf7
+lxml==6.2.1 \
+    --hash=sha256:5be5874e68f2d221f93eca00a9bda5ba55f7bf416f62c11dc9bb01333fca6432 \
+    --hash=sha256:75ebf287f19cebb5b516f23abe3df1cd11690259c60f9f28e557d0ef5e8649f9 \
+    --hash=sha256:a54618cebd7bcc60f7e6aab38847bd54d99ba8f8413faf790690a863e06387ff \
+    --hash=sha256:aa3afba1d1813afab2fd1e26b6f9a245690359c023b53dfe576432547f4905f7
     # via
     #   doclang
     #   markitdown
@@ -382,20 +374,20 @@ lxml==6.1.3 \
 magika==1.0.3 \
     --hash=sha256:d54d751576e357551ce9a29a9391260d2204ba437e3744fc3fb921724c84da77
     # via markitdown
-mail-parser==4.10.0 \
-    --hash=sha256:1641d98e6a917f1a9c17bbee7deef3da833adc1b8829077d58dbea3ae7008ed5
+mail-parser==4.14.0 \
+    --hash=sha256:624b3f1db78b0a22eb57d86fd675bbbc8109a1c103a03c6243765e11965bcf48
     # via docling-slim
 mammoth==1.13.0 \
     --hash=sha256:b5facc07512dfbabacee3c80f92ca48f92bbbee202663aecdc695abb15444c71
     # via markitdown
-markdown-it-py==4.2.0 \
-    --hash=sha256:1534e7fddd5e71cbeaa7daf3650abf8922447e96aea60b1485eb7a088b73bd02
+markdown-it-py==4.3.0 \
+    --hash=sha256:365842b7facc3a9228ad7f85d272c32b1df7eaf971237142b5aa0347dc69e540
     # via rich
-markdownify==1.2.3 \
-    --hash=sha256:29f60a42512ee9e721560ee143edd0e366637bd9339bc1eff7fcbb75147d9bb4
+markdownify==1.2.4 \
+    --hash=sha256:0773247d34c0ddf7b333ac0aeb7ce1851297738dcc1f91068529d83179dc3a56
     # via markitdown
-markitdown==0.1.9 \
-    --hash=sha256:32a5318ab8b7717baee4bd64e03484c894b203385f794a4508e26cb987cb98d9
+markitdown==0.1.10 \
+    --hash=sha256:a799e571b6753f0c1f1cf05f9bd716e092ad7fb589f13c5de628b75e12d8eb44
     # via -r /tmp/requirements.txt
 marko==2.2.5 \
     --hash=sha256:24aa6814e92e84b7dbdb131b2cd3de470b95838671f85d09d3b1957737e2ecfd
@@ -434,28 +426,20 @@ mpire==2.10.2 \
 mpmath==1.3.0 \
     --hash=sha256:6b77d46449d40fe3686e4638e599412b20ba2fc91f1a3eff008b15f233b464b4
     # via sympy
-msal==1.39.0 \
-    --hash=sha256:be7ce064ca9fa1d91d9ecbf23dd2148f417b095b2e6266ceafe72dd800b8ea9a
-    # via
-    #   azure-identity
-    #   msal-extensions
-msal-extensions==1.3.1 \
-    --hash=sha256:2191046d7d724928b955025244fa7e93a7e15738920614bf0da38823d145ee21
-    # via azure-identity
 multiprocess==0.70.16 \
     --hash=sha256:15930e23ae04b910aee1b3dcbefa702abfd31f376a1c12159064b7b09cdb0788
     # via mpire
-narwhals==2.28.0 \
-    --hash=sha256:b41be1b87bb50a6c811c5eec9961009fee66b03da985d458bc2ac97838afee09
+narwhals==2.30.0 \
+    --hash=sha256:933c358f43b841643ebec06e041d0cc7d9f656302b391c0c9ee1aef426f8067f
     # via scikit-learn
 networkx==3.7 \
     --hash=sha256:5b06f4e25ff08aca746965dca04ee81f4573b6e975cb361e91780728522d0766
     # via torch
-numpy==2.5.4 \
-    --hash=sha256:1bd31d9750050ea27f63805aaab1b7d7b307b4d79d23b369302b2b18f9120a44 \
-    --hash=sha256:21caef82c4423dd3a3520207d0bdd227e77575893380c391f17020e1ad64fec3 \
-    --hash=sha256:610e6e13c175bf446e03f0ce8035c72fe95848414eb4016594ec3bcfab26f284 \
-    --hash=sha256:c079a0e49c7cde6e696d6c2a936070d02caea5c5059cd2ed6f512994c1b05cdc
+numpy==2.5.5 \
+    --hash=sha256:046ea43d3a689b0ff1459b5cd140e152de0c2ee529bb74ab46283c10bc2fd43d \
+    --hash=sha256:2fc934ce413eabf795703578250a06cca93f1c98be00bf80e802f8dfc08d6c39 \
+    --hash=sha256:9e3356f1fcb5222a6f8abf4a5f437c87a4b46f75459560f2a5b5add636edcab8 \
+    --hash=sha256:efd68bee3c44fbfca780ee602f47e9596ad7939b98b2fec80d5b1c8970f63bdf
     # via
     #   -r /tmp/requirements.txt
     #   accelerate
@@ -477,11 +461,11 @@ numpy==2.5.4 \
     #   shapely
     #   torchvision
     #   transformers
-ogx==1.4.1+rhaiv.0 \
-    --hash=sha256:eb54e0c0651eb3f34b5716029de8cc618e97b699cdebf12ceed1df1e2c358358
+ogx==1.4.2.1+rhaiv.0 \
+    --hash=sha256:2b0159a2d4f97ebdd24a8c8df153c8901ed7692bb26a58763c82de69714859f2
     # via -r /tmp/requirements.txt
-ogx-api==1.4.1+rhaiv.0 \
-    --hash=sha256:ed62bca052d4e19f87463e08c888b7361220fc742b1ad7672e8a740d9bab9350
+ogx-api==1.4.2.1+rhaiv.0 \
+    --hash=sha256:e23f1d38772dde9b771b8bd44fb864e24e150d2e877c05476a3c7197489641c2
     # via
     #   -r /tmp/requirements.txt
     #   ogx
@@ -493,34 +477,30 @@ olefile==0.47 \
 omegaconf==2.4.0 \
     --hash=sha256:40f4e2b6d83a112143b02be4862571a4f9c137b76588c23440ea40f07ae3f398
     # via rapidocr
-onnxruntime==1.25.0 \
-    --hash=sha256:38787539fdb27406f9189ed06d5f6d35a56ad01d1676056ae4839ccb3ef5e1da \
-    --hash=sha256:3c9ee87f6024581bf18adb339b41de8d8fa92006d34fdd6124ea832bfb41d4a1 \
-    --hash=sha256:64b70369f68de818f618a05c6c76fa045053199541189edcf341babafe1f4fa1 \
-    --hash=sha256:8396917c4c03478229d6919fbba8d5eac530ae2fc41befb5bfc6a28a2fa953e5 \
-    --hash=sha256:9e6b75499d5b5a25237a3c3ef5dc514fc741d7b44f0058fbbeb5f7d400ca6815 \
-    --hash=sha256:d10230f4ce84692a1cd8ce2eb32e5a9e0229e20c355a739f4d9c35672771f50e \
-    --hash=sha256:d61ca53ad8ec3ba5d3c2e4acf7ee62f611b59003cd4c61da5402b42fc8271b84 \
-    --hash=sha256:e8d2b875f4a870e6055759eaba39da8bb12465e5ea51b73cd82799b9880b9553
+onnxruntime==1.32.0 \
+    --hash=sha256:5e74d5283fdd59c7b50b74d0ee8950f8996fc2908a9d55a71767fd2ab5c994db \
+    --hash=sha256:c99100e228b2273d5db7c916ba07f683e7a1f97789b2b059b1f8f1ee188ef9f4 \
+    --hash=sha256:eaacd63f4416b0e55af56cc1bcbc33a84f2ac60c7f1641a153424d054045e389 \
+    --hash=sha256:f781b5827ed720378b5bd6e356ad3bd5ec6984e5b9974d43d6b2062da3681354
     # via magika
-openai==3.42.0 \
-    --hash=sha256:6fb70fa56442135d74e8138f0ad2186c79380f134278085e4a152fb35a9237e3
+openai==3.65.0 \
+    --hash=sha256:c174afd726feca1ea972c015857c455617d6db90996fe869eae839652a7141dd
     # via
     #   ogx
     #   ogx-api
-opencv-python-headless==4.14.0.94 \
-    --hash=sha256:07187f90ef8e7fadfa375ed6079ded363dd67d98c0bc82c664d5b6085bdacbd3 \
-    --hash=sha256:171301ba7a6f644543fc386b06fcbac2df8c197b57bd7c44022388c8a09f8a91 \
-    --hash=sha256:6c26bc68ce01808240c9bcd86e6b8d0a4a24dc7cb7e314e40eb9c5a29ee5af54 \
-    --hash=sha256:9f7452fde4e9b3c518bdb9ab29cbd668c9ddc75ee46d5c8c2309097e2d445dbc
+opencv-python-headless==5.1.0.95 \
+    --hash=sha256:1a01306f6bf6214cb1d5813e02addedfb2b04d126f1d44054bdd7df31519c8b1 \
+    --hash=sha256:54281c44a0088e350b5a61a3d3836890e838a0d2162de3e4695bde3942666565 \
+    --hash=sha256:5c7d746afe34bba5d8a2104aa95009897d373e0ace9f44231fd2c259a03f3478 \
+    --hash=sha256:6ae6de571f71629ac6aa79d855e898b3c09cee1dba6f157a20283c3a2913c01f
     # via rapidocr
 openpyxl==3.1.5 \
     --hash=sha256:92b5e3cc9fe50ae616fa731d214f7c72ae4b8332e556ec63aaaa537e33ccddab
     # via
     #   docling-slim
     #   markitdown
-opentelemetry-api==1.45.2 \
-    --hash=sha256:1c2c5b7c518aa7582459a623dfe4523b66a05add1fdef2f18fb8cc6fd3026766
+opentelemetry-api==1.46.1 \
+    --hash=sha256:e7198c06a53a92cc76ef4ad7769f7260088aa86a1be8346f70c6d9bb4b7d3815
     # via
     #   anthropic
     #   fastapi
@@ -559,39 +539,39 @@ opentelemetry-api==1.45.2 \
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
     #   opentelemetry-util-genai
-opentelemetry-distro==0.66b2 \
-    --hash=sha256:d91a99db322afdb3f0c5bf106e3558a258a82924816c282ec591fe1a912ecc3e
+opentelemetry-distro==0.67b1 \
+    --hash=sha256:eace0426a6d182bea76314fec6e0dd56381d9e33032f22a10e104cc5517c962e
     # via ogx
-opentelemetry-exporter-http-transport==0.66b2 \
-    --hash=sha256:0cbc33e293461503c5b5f03a12ec101bb80b948cc0d4092d07debd57fb8529af
+opentelemetry-exporter-http-transport==0.67b1 \
+    --hash=sha256:f0fc306bbb9fdcf2ecdf1b19f11b6fc555886d0fca61bc2026d32369c03be897
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-common==0.66b2 \
-    --hash=sha256:465eb61ab6af5548968a7cb4d7a6c63d08931a37abe46d58d2347ea5de58634b
+opentelemetry-exporter-otlp-common==0.67b1 \
+    --hash=sha256:bf40f9891085dbb263d578a04d30fe79251ad3eeff0642a236f90fc6a372947d
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-common==1.45.2 \
-    --hash=sha256:bac94fa9d258056245bb4d1e45e0db29263e4bfdd7478befbaaa4fce1718fed7
+opentelemetry-exporter-otlp-proto-common==1.46.1 \
+    --hash=sha256:85736643836df8ea1df45a641c6139006d23a421b828590aa22a6fd7f3c7ad4f
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-grpc==1.45.2 \
-    --hash=sha256:20459b46e2bcc6649a0cb5132696b651e85213df80fff78980e448feea91deb9
+opentelemetry-exporter-otlp-proto-grpc==1.46.1 \
+    --hash=sha256:9fafa892de5586f82d1ede308c18fb8639e6e25142dd4e925864408a0288c5a0
     # via
     #   -r /tmp/requirements.txt
     #   ogx
     #   ogx-api
-opentelemetry-exporter-otlp-proto-http==1.45.2 \
-    --hash=sha256:c48c1757d1b092ec02d37b7407f75fb83dd8d4ccb2e9c43fbffa54ffd13078c7
+opentelemetry-exporter-otlp-proto-http==1.46.1 \
+    --hash=sha256:b2285d00adaba71813a34c50948bf9bfdd0768654b2eb4727f5ad0721bba19d5
     # via
     #   -r /tmp/requirements.txt
     #   ogx
     #   ogx-api
-opentelemetry-exporter-prometheus==0.66b2 \
-    --hash=sha256:348665675106673819249fc094889444393d33046e3de564abb9e95cb005218f
+opentelemetry-exporter-prometheus==0.67b1 \
+    --hash=sha256:b638eb1a1bc5217ca76282ca67f69d0096fa960361dbc3d66de9455e2e1d22dc
     # via ogx
-opentelemetry-instrumentation==0.66b2 \
-    --hash=sha256:1f1ffbf85598b2dbcd4e9d953ed2c8734f5bd1f9212ee08a239f349465077ad3
+opentelemetry-instrumentation==0.67b1 \
+    --hash=sha256:6224ffc43468dec1803bcadb1b9a7816c036fc88992f4707539c4e2ddeda1a58
     # via
     #   opentelemetry-distro
     #   opentelemetry-instrumentation-asgi
@@ -620,96 +600,96 @@ opentelemetry-instrumentation==0.66b2 \
     #   opentelemetry-instrumentation-urllib3
     #   opentelemetry-instrumentation-wsgi
     #   opentelemetry-util-genai
-opentelemetry-instrumentation-asgi==0.66b2 \
-    --hash=sha256:af140b4dcba06633a43a6ec90254ae65bd9589b6a4fb45b6af8f9daeb01a55a0
+opentelemetry-instrumentation-asgi==0.67b1 \
+    --hash=sha256:1ddf179a8703ed37977593a59580b1d83b076b04963b9032ac28d183d1403a9a
     # via
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-starlette
-opentelemetry-instrumentation-asyncio==0.66b2 \
-    --hash=sha256:bc6661d9c7ccf833292e68a96f1d029a1e3851afa03467caadc3630f9dfef828
+opentelemetry-instrumentation-asyncio==0.67b1 \
+    --hash=sha256:32a28b56ce2b262eef533fc67af8af9ecc6d04024a69580590311e384e08b4d2
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-asyncpg==0.66b2 \
-    --hash=sha256:2d75d70efd90a330b58c5791f61d7133301208fe541a6249dd6dd7e70aed4497
+opentelemetry-instrumentation-asyncpg==0.67b1 \
+    --hash=sha256:1e9b772ed70cabf914d8f8d8315f4bc0a794fe6e02332094baf925adcb2b7498
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-boto3sqs==0.66b2 \
-    --hash=sha256:d1d3963111e86aa8ac00a17bf4cf221e1bf3c72a3bcddd4329d3b1e8803ed547
+opentelemetry-instrumentation-boto3sqs==0.67b1 \
+    --hash=sha256:3d548903d604a12ba86e6fd879795995e0d8839cc831dfe3dc112157399afaef
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-botocore==0.66b2 \
-    --hash=sha256:797c13aec92aee06303327513b14a7ba1e4af4ef306f144278c7ada74dfbf2c2
+opentelemetry-instrumentation-botocore==0.67b1 \
+    --hash=sha256:2eaf11c0b0eee12b11702eea7450ccaa4dcd106793ceab9bbc67f552d7e5c023
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-click==0.66b2 \
-    --hash=sha256:bf32828ca04dcf087be4c305d0eb9947970a9c92230a6e0c953b130d7ce97ad5
+opentelemetry-instrumentation-click==0.67b1 \
+    --hash=sha256:ab7a1b64d2ceace50026199cf65a1f6bce12edeadea5c286fe4d9def1767c2e1
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-dbapi==0.66b2 \
-    --hash=sha256:574075f109c40d3b80f19991d649a03ff05d316542785c051ea8dfba467e39e0
+opentelemetry-instrumentation-dbapi==0.67b1 \
+    --hash=sha256:d56194367a8dfc8fd49880bd65e94ce8b716d955846eebcb0368a26bac3cb096
     # via
     #   -r /tmp/requirements.txt
     #   opentelemetry-instrumentation-sqlite3
-opentelemetry-instrumentation-fastapi==0.66b2 \
-    --hash=sha256:cc1416f2f1fba63ad4184261d1b79f4bd5679edb8b1cd5cc8fc15b8c8295da07
+opentelemetry-instrumentation-fastapi==0.67b1 \
+    --hash=sha256:4b5d1d9f817fc3b5d8bda3ade126a011f267e4bb1b8c95f235529a2ff04c44f9
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-grpc==0.66b2 \
-    --hash=sha256:f34fa2c1de22910908be1e8b436dfd94b37a66672c0c2dd5a0e4ab7cc653a87e
+opentelemetry-instrumentation-grpc==0.67b1 \
+    --hash=sha256:306a3cf01e2f58ddc1b181383490fe6cd9ecc9444fbebcf46d10815f06f85d11
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-httpx==0.66b2 \
-    --hash=sha256:1b6b975c16a6ae2eaf64abfcad771e3c206b4f814ea7fdcf1ad82feeb3fee262
+opentelemetry-instrumentation-httpx==0.67b1 \
+    --hash=sha256:3e60322d8837be2f88a0f259691095e779bd8e0367c9515e951214d1eca1e375
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-jinja2==0.66b2 \
-    --hash=sha256:16df3087ce3f5d0399a35d8b36e0da25bb51f2e2e4f2a231c759a9b031f5bcae
+opentelemetry-instrumentation-jinja2==0.67b1 \
+    --hash=sha256:383f5573ac72c3c2d1bdf11a43ac0be58f16869a91c612c24640b9acba289937
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-logging==0.66b2 \
-    --hash=sha256:808eee7414991a9e81b8c0f5b42ced4922d8b83360a56e000354f0e260804be6
+opentelemetry-instrumentation-logging==0.67b1 \
+    --hash=sha256:f81f9db4343862bc58ffb1fc0cd21e57c99b09886a40aa878586ef6fe7b4c481
     # via -r /tmp/requirements.txt
 opentelemetry-instrumentation-openai-v2==2.4b0 \
     --hash=sha256:1e00efdb2ee7e0baef66b2482034524f5726eef7e05325d4a51d32ec2083ef91
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-pymongo==0.66b2 \
-    --hash=sha256:44ed5d3f6e0ab30a3016a06ad6b2e86ae6b5474f7b65153c749a98a2a52dbf40
+opentelemetry-instrumentation-pymongo==0.67b1 \
+    --hash=sha256:2b9ff7ea67639566b6eed2d44790fa56b6b9e516aee7a1ca9df8765e0e9a7fe1
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-redis==0.66b2 \
-    --hash=sha256:10bee81975f1205ac6583ffdb608f0093b5b31f1582bb7f5ef5437e33db3bb9b
+opentelemetry-instrumentation-redis==0.67b1 \
+    --hash=sha256:885e1c8f4440c963ef778b7defecfe189c7bb03eeb494f12ca727d97fbb2b63b
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-requests==0.66b2 \
-    --hash=sha256:ff982f99a1f1ef2402fe6bc13ae3671a1d8aa888b93b43e8282efdde0f31c956
+opentelemetry-instrumentation-requests==0.67b1 \
+    --hash=sha256:13d6d8e3a5458b7f2cb03f5a462e09644daf06baff4b3e79e88997da08641724
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-sqlalchemy==0.66b2 \
-    --hash=sha256:d3b55957a819325b174ca9dee0350fe59723656ad66542edcf30a1cc3a553fe5
+opentelemetry-instrumentation-sqlalchemy==0.67b1 \
+    --hash=sha256:89549d53951497f1a733fec72cd006939640d86bb96332f61d0e8619aaa92471
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-sqlite3==0.66b2 \
-    --hash=sha256:7652036e240b747bf68d48a77eeae20d0cb39cf26bd85002782c9c0407ccb9f6
+opentelemetry-instrumentation-sqlite3==0.67b1 \
+    --hash=sha256:4b496729d7d0c9586a5cc736b04b7c2e446319f712136d7c439072b982d876b9
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-starlette==0.66b2 \
-    --hash=sha256:6d09ee99a6c9640b4107f7d044297d611b1da5a2542f3d9e536d919b7b05e99c
+opentelemetry-instrumentation-starlette==0.67b1 \
+    --hash=sha256:1e65c50f429617fbfec43bb1a6e42dc395b672a93937a074e07322491dda7e05
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-system-metrics==0.66b2 \
-    --hash=sha256:f49c7b18e3b3b417b30c25e3abf54bb40502d67f1e1f6dd8fad14c2b36362203
+opentelemetry-instrumentation-system-metrics==0.67b1 \
+    --hash=sha256:9b52d9241d6d0279821cf8794fe98f62f23bc2104e7a5666b84a58a50c6b58a2
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-threading==0.66b2 \
-    --hash=sha256:72f6094e80fccf07c83801da0236f93bbcf5a3d9a3bac48acfcbf5fe6858f0bc
+opentelemetry-instrumentation-threading==0.67b1 \
+    --hash=sha256:73df07c6c52ad1497ed10128a58d414bd5c5b624530d05a1bb4111b70341ed8c
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-tortoiseorm==0.66b2 \
-    --hash=sha256:681858da103896e00a6c2112513f145be03d952639aba8d01a1f256dc2343f5d
+opentelemetry-instrumentation-tortoiseorm==0.67b1 \
+    --hash=sha256:5b174a9ec24af1ab757e1a0bbe9f1b85482a32ee29d5031069d716e0f2619bb7
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-urllib==0.66b2 \
-    --hash=sha256:5947b79282ece44f044d3eddc25a372052f255e7165e8461fd00bccd24867491
+opentelemetry-instrumentation-urllib==0.67b1 \
+    --hash=sha256:035e6478fe8ebdeac4be062a2ab08468d7bb3548c057b1072b9368daabe851d9
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-urllib3==0.66b2 \
-    --hash=sha256:4b9776b8c9682855651daa85216bf005d66a06f540c4c35bab2b8f9ebcd0c3cd
+opentelemetry-instrumentation-urllib3==0.67b1 \
+    --hash=sha256:dde281ac3399cf18755b2f2073c24a110c1cc04bc49fa703d41be56a79255d6e
     # via -r /tmp/requirements.txt
-opentelemetry-instrumentation-wsgi==0.66b2 \
-    --hash=sha256:a78af6effa1b3bd94632f151d76b60d470b0d80956631b19bdff824558694cbe
+opentelemetry-instrumentation-wsgi==0.67b1 \
+    --hash=sha256:3de34bbcd6ab740fad3bda220f56e4a8a1969c12b83fc231f2dc1636c8b98fb2
     # via -r /tmp/requirements.txt
 opentelemetry-propagator-aws-xray==1.0.2 \
     --hash=sha256:ee5af6317c98cb670922cea5fc517bafbf7d0220383c44cbf7ad135f30c7ac3a
     # via opentelemetry-instrumentation-botocore
-opentelemetry-proto==1.45.2 \
-    --hash=sha256:350c1602053284202632cb0e4b87a63b65ecaf1ac34b49c250987e8ed066c4a7
+opentelemetry-proto==1.46.1 \
+    --hash=sha256:3226787af5994b79abe5d7cf30ada8b77a6aec286eaca9de998f9c9c8a6d2f44
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2 \
-    --hash=sha256:91e4d5375d733df3fa7cdc1382c38cef577da2baff4bb8a48a35b44490fdc5ad
+opentelemetry-sdk==1.46.1 \
+    --hash=sha256:3fc9e8402995fa4298876d85e6e61e5462c4ee947c45bde5e94527d6f675a164
     # via
     #   -r /tmp/requirements.txt
     #   ogx
@@ -719,8 +699,8 @@ opentelemetry-sdk==1.45.2 \
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-exporter-prometheus
-opentelemetry-semantic-conventions==0.66b2 \
-    --hash=sha256:b831ef3035665e7b22d677beef4bf197c0a188c2739fb3e519fabe7ddcb87bd6
+opentelemetry-semantic-conventions==0.67b1 \
+    --hash=sha256:e789b3e3c33498ce6e95f61e3456628b93e308277086d963f6e8e3d656672b7b
     # via
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-asgi
@@ -750,8 +730,8 @@ opentelemetry-semantic-conventions==0.66b2 \
 opentelemetry-util-genai==1.3b0 \
     --hash=sha256:2885cab4c6a69312114245cdbf390143768fbc8df08a1d7f7306bedab31db774
     # via opentelemetry-instrumentation-openai-v2
-opentelemetry-util-http==0.66b2 \
-    --hash=sha256:dfe29487765cac58e3bafb35c901b1eb186471af6fd7124f9c33e6c7d7d8580b
+opentelemetry-util-http==0.67b1 \
+    --hash=sha256:b5dadee04163b7adc6f1aa8bc7368127ca29ff8ba3233ca0a73dd21ea59448b0
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
@@ -767,22 +747,23 @@ orjson==3.13.0 \
     --hash=sha256:9aff125c3245ecf7340190d33303a59007a9ad38e4ea84b0e57fed79e7a3f9f5 \
     --hash=sha256:d22c5a97019e6dffd760ca1857b2a3baadff3696f87e804a19cb28872b2dae2a
     # via pymilvus
-packaging==26.3 \
-    --hash=sha256:4351cc62d6fddd97665746370cd5d662b3ecf6b18de686db4d704acbedda7a15
+packaging==26.4 \
+    --hash=sha256:a535b3411906ee269d941b6e43a3e167d3dd6746929802fb287f9d1f5acccb09
     # via
     #   accelerate
     #   faiss-cpu
     #   huggingface-hub
+    #   kernels
     #   matplotlib
     #   onnxruntime
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-sqlalchemy
     #   transformers
-pandas==3.0.6 \
-    --hash=sha256:0fddc5805f6936f3273a7e38448a199c0eb5ca9b4e59182463087c192f465b1a \
-    --hash=sha256:2297f895b7f0885233caf9382ba081527cd42f0da1ba77fb9ca80d3f0657b60d \
-    --hash=sha256:5179a7c5d4ee06dc326665100d88767fe93c84e6c8cb17ce53bb65430915f731 \
-    --hash=sha256:e6bc62ea3040e1204b8c24819f89ca5a912dc61cceab40e80858d1bcfb380295
+pandas==3.1.2 \
+    --hash=sha256:427a3442aa0dce34fc00177cd7253ec88b1a1019f95b051b65d1318a85e8974b \
+    --hash=sha256:7a5ca65da1820b0652f5806b3f88811e4788b35e2949dd34f1f9c920cd072854 \
+    --hash=sha256:a0f1436511dc191bc29c5e6952430bba530c7d464553e9d60a23c1c066d04d4d \
+    --hash=sha256:b00cde973cd67a5e71eb96a07e95d9b31ef7cd3efd552f5aa80b6c6288bf043c
     # via
     #   -c distribution/constraints.txt
     #   -r /tmp/requirements.txt
@@ -794,8 +775,8 @@ pdfminer-six==20260107 \
     # via
     #   markitdown
     #   pdfplumber
-pdfplumber==0.11.10 \
-    --hash=sha256:f0812d819b7e8fd21f32b4cd8b2b3e2a9fc103ee354a8ec2ba12aaedc4b6e4b7
+pdfplumber==0.11.11 \
+    --hash=sha256:c934e6727208643ccef3020892f8fb6c85d03bd35100caeaa289bf75ea2bf0f7
     # via markitdown
 pgvector==0.5.1 \
     --hash=sha256:0ff34d0b0c09ccc8c0f2c6ad6eddeca1845ea5fb1dff066dc9b79dcd18e767ba
@@ -847,15 +828,11 @@ psutil==7.2.2 \
     # via
     #   accelerate
     #   opentelemetry-instrumentation-system-metrics
-pyarrow==26.0.0 \
-    --hash=sha256:085eda8610513a9ecfd85303ea51e13a86789e2b1ab91d77725a19ac40d5bb7d \
-    --hash=sha256:1560937cb43420d4d9f8919d318a37e4952ec9d8c32bc634f8eb381c97f4d25e \
-    --hash=sha256:163d42abbdd9e2a051659d18c23a79f4815148e9a8ad1adc23614bd786d76df0 \
-    --hash=sha256:1fa4d870e0c347925fd2320f3ca65675a435338e246649ba716860c5a6080dab \
-    --hash=sha256:3e2ddec0f7641461375d94eee18cc66db1adc3bd29a88e9fa09e3bc74e799f2d \
-    --hash=sha256:634e2b6605b6e8a0c69eca8681444869ab83a7ee11b491e33567f1f8e8d942dc \
-    --hash=sha256:6ae49646670ed7fc285d2fa768585ee60f2ec9c7844273c6e21f46e05f2d7cf5 \
-    --hash=sha256:d714057242dbbd8a208b6b15bb2e0d1802699de3656e747b97a0fbfa200d1019
+pyarrow==26.0.1 \
+    --hash=sha256:24e84b985646b859441c2e55353d62477100046b5c9fb5e3d6435ee77a22bf3c \
+    --hash=sha256:3bc1e5dfb2ce7d0172c1de956d3d0495fd79b43b62a2c40b07d91fe5db62a0ad \
+    --hash=sha256:4deeed46fe18d4ce4113c3cb112d71e61096e03e4010ac8daae296d647e6b603 \
+    --hash=sha256:af4a68d0c98f57dc33b19b9bff1c67a687a868991a1a6c4fcf2d6fa0413aa7f8
     # via milvus-lite
 pyasn1==0.6.5 \
     --hash=sha256:6735be94c6591189cbead6ddc345236ef88f212e062941f4394382b56370058b
@@ -872,8 +849,8 @@ pyclipper==1.4.0 \
 pycparser==3.12 \
     --hash=sha256:4d9e76c9a9bb4ff0cc899113045b8c35810f70dee6cc979abbe6edfa73bca1a8
     # via cffi
-pydantic==2.14.2 \
-    --hash=sha256:c787d74500d8a86950bb3aeba8291a0e702fa68a8c2f661aacc6b2aee0866961
+pydantic==2.14.4 \
+    --hash=sha256:f73b0e7b90e30d7e455a0efaab81765f3abc22b27f3c963d0a684eb9c0e91159
     # via
     #   anthropic
     #   docling-core
@@ -887,14 +864,14 @@ pydantic==2.14.2 \
     #   openai
     #   pydantic-settings
     #   qdrant-client
-pydantic-core==2.50.2 \
-    --hash=sha256:17ff80fb8c58d374d2c767857f3e7329b855365df40b989974a947b8ef94d338 \
-    --hash=sha256:c9c47b9d60bf01bc94233a6cf4ebe4179c664477589e0ee82572abdf404d5151 \
-    --hash=sha256:dedb5e8ca226571c5acdd3a91e83bdadbb0d5290eaa744c1e2e0b21011956955 \
-    --hash=sha256:f2511c014ca91b10958e608f79d1e7193c1a93e1a58399e7a83cfff951547416
+pydantic-core==2.50.5 \
+    --hash=sha256:02d99f8bc3b6a838d0a0ddf7898327cdb1e351ff54d5a6d5f4a5d3fa48397256 \
+    --hash=sha256:056c1895e80096fa081ba5ef173f22e78a70693cd9e005049308feeded40d392 \
+    --hash=sha256:a87710fa49f4bf1dfe2cb7703d30f5a3174f83d3f013493581d8e98147eec531 \
+    --hash=sha256:ef14c5db3c51fc712a0a0c0c7c04a72af4f8e9da5e4b2effee11250bebbcb99a
     # via pydantic
-pydantic-settings==2.16.2 \
-    --hash=sha256:5ae95156012b042b3fa01a83fefea92abc915464ea22ae601f378198e609a372
+pydantic-settings==2.16.4 \
+    --hash=sha256:8e52b72e8b2c06ecf22332731cdef5288a1670306fe2cd69889940895530ec8a
     # via
     #   docling-core
     #   docling-slim
@@ -909,32 +886,29 @@ pygments==2.21.0 \
     #   rich
 pyjwt==2.15.1 \
     --hash=sha256:93c255639f9db189d03b4ebdbddd34e912a77961801bae3ae5424028f4154894
-    # via
-    #   mcp
-    #   msal
-    #   ogx
+    # via mcp
 pylatexenc==2.11 \
     --hash=sha256:67fc3028811a89f2d3e2d9c51180014c7ff316c94cbcfd14126a8986fc36ff92
     # via docling-slim
-pymilvus==3.0.2 \
-    --hash=sha256:a8baae29646e0b6cafa11509b6288e79b0a15584315121f860e42b04d57e0fe5
+pymilvus==3.0.4 \
+    --hash=sha256:00467b2a50bcb870aa2d2a3f4b1384915b4aa75c062d309b12b7933ad8be6534
     # via
     #   -c distribution/constraints.txt
     #   -r /tmp/requirements.txt
-pymongo==4.19.0 \
-    --hash=sha256:2b0ed0984a564801d673cd336419d8e1edf773b3d7f410f4e29c2576027bda75 \
-    --hash=sha256:9018828ef92d56d9d8ba2d3cd3a712e0d6a3a1ec9d94bfc17647675e051c4dc8 \
-    --hash=sha256:add26d7761fa18be616f4d356176db2fb44960c9435b6c41749bdaaa45daab7c \
-    --hash=sha256:cb436330f41636be8a3a9338ddfa0324478790aa89df77213445d3528e3e301c
+pymongo==4.20.2 \
+    --hash=sha256:2ad35ad5dc0d9c286890090b2a2689e9ca88c86bfd87a48c6dfb8351f84d6f97 \
+    --hash=sha256:99de777f6f00f950a2f259df0c3c38c6afe293bbaeebdec7edc0a84f0facc35c \
+    --hash=sha256:b134bbc454ca7661d74b97fbec12a87a86c5d30d05dce3b725e5c0ba668a6832 \
+    --hash=sha256:de7be37a1d954e8e56287917ec4a741d0751fa141515e6f8449f612f2521cd89
     # via -r /tmp/requirements.txt
 pyparsing==3.3.3 \
     --hash=sha256:70365e89f425163f1ab11f6f1dff6e17c4fcaa3820f35bbc9bf3c6ca7ab04eb6
     # via matplotlib
-pypdf==6.21.4 \
-    --hash=sha256:cbf2dae6df9450e56f0a0978e403d72cdd4a884946d83d305f375111ef7b2bd5
+pypdf==7.2.0 \
+    --hash=sha256:eef36d0a9d96da87cddc8ee4265798533a6e37daf5b068c2dc8d50f481bcc60b
     # via -r /tmp/requirements.txt
-pypdfium2==5.14.0 \
-    --hash=sha256:1ef9824c4df3e919fbb39d475940a7972476d7b803f5b4dcb92a985fe4f59183
+pypdfium2==5.15.2 \
+    --hash=sha256:05dda48bbba53b5aebadfef424ae920cf0afcdb82a20977dce57a188d335d76f
     # via
     #   docling-slim
     #   pdfplumber
@@ -954,8 +928,8 @@ python-dotenv==1.2.4 \
     #   ogx
     #   pydantic-settings
     #   pymilvus
-python-multipart==0.0.32 \
-    --hash=sha256:5c05dad77bed48208fa6f39168e3f7ba96b72ad7ed58c88630025aa739e5e9b8
+python-multipart==0.0.34 \
+    --hash=sha256:7fdb9f5e9b2da1122158cb7dc1fae2e77d8537a4fd3d5bc827a98d72c8d73583
     # via mcp
 python-oxmsg==0.0.2 \
     --hash=sha256:1f66259cf346b01d71bf9d8c3140989cbe43f60282d7b7bd273d0ba371d4c4a6
@@ -965,15 +939,16 @@ python-pptx==1.0.2 \
     # via
     #   docling-slim
     #   markitdown
-pyyaml==6.0.3 \
-    --hash=sha256:098744412b0c4bd8dc58605244251273cb2d78e76a21cd6969d927a9e0dc998d \
-    --hash=sha256:41724f293a440cee7a33953bb32d22ed72e31de54a3173b423556a86f6fb5b28 \
-    --hash=sha256:7722fec06c9d43d2e3941a6aa18c2292ec0753b3e22255380f30e0dbf53f8b32 \
-    --hash=sha256:dc5d2526c3efc28a4f3573f51f9ba9c52a0eea7b571b3142b6952056aa279dcf
+pyyaml==6.0.4 \
+    --hash=sha256:1f43160f950096ddbf797545277a57c89a3ed4e69912cc7a80763077a20e6b84 \
+    --hash=sha256:53e25fcb67bc0e05c7db6e98f95b4dc72907982b6f35314da5952f6b33cf7895 \
+    --hash=sha256:a81386d68fa1c48b0e93f28558477bc1ff466822033b0658524d59a5d5a507a1 \
+    --hash=sha256:fe0d761bfd8eff7aa4c52ea4d7dff2682ddf9fac140861b3a74919e2c3fea854
     # via
     #   accelerate
     #   docling-core
     #   huggingface-hub
+    #   kernels
     #   ogx
     #   omegaconf
     #   rapidocr
@@ -984,19 +959,19 @@ qdrant-client==1.20.0 \
 rapidocr==3.10.0 \
     --hash=sha256:d5620c0c4fc377393ca76c99754d323a3efc11100b2b2c5f954daee5392b23c9
     # via docling-slim
-redis==8.1.0 \
-    --hash=sha256:343587ddac32e34228cf9544533c9aa4e153d3e9c42b6334007a7f7b035cff10
+redis==8.2.0 \
+    --hash=sha256:6cb3fd75fa1edaf5cd85cafcaf71ffa6c6db7668129ba2ec6087288779a2aee6
     # via -r /tmp/requirements.txt
 referencing==0.37.0 \
     --hash=sha256:4685ef55bf2b588041511c2da78baf592391aabbc86a4b58d60f9891b2c7a113
     # via
     #   jsonschema
     #   jsonschema-specifications
-regex==2026.9.29 \
-    --hash=sha256:1f419422ad82912a48b938a46666fd3a0bae5c82afeda1124842436b87f64feb \
-    --hash=sha256:973c3093ee9b5d6a4557103ccb4ea708a8219b81d31a5fc8284965aa43ebf5a8 \
-    --hash=sha256:ae01ec680aebcdb804d6cd76cbf3ef5818723e96f94986bb8ff7079dcc2168da \
-    --hash=sha256:e062cf3592a72eab3025fa4526900b933cd13d65243e5b9c3d24114eb92dd8e8
+regex==2026.12.2 \
+    --hash=sha256:31eae0e516d00fa75a14f4eb0ef872c3c2ee1a5223b30ce92ff2563e5cf9fcde \
+    --hash=sha256:9be8fdc37ec8fe6c2f6dc41340a8aef52c91ba4e1e8580011b55cbe9c9ce571a \
+    --hash=sha256:a7bab0beecfc9d09188ace4750ec23c85da72d8019413d72759159a8af74c40f \
+    --hash=sha256:d7c4c061cb755c8b1cb0f8341a941d7497983e0a7f962374e50334ea799977b9
     # via
     #   tiktoken
     #   transformers
@@ -1004,13 +979,11 @@ requests==2.34.2 \
     --hash=sha256:9cda5eb390499b4264a44d85e3287e9e0632c7c1d7edfb8cd26b0d0379de4ba2
     # via
     #   -r /tmp/requirements.txt
-    #   azure-core
     #   docling-core
     #   docling-slim
     #   google-auth
     #   google-genai
     #   markitdown
-    #   msal
     #   opentelemetry-exporter-http-transport
     #   opentelemetry-exporter-otlp-proto-http
     #   pymilvus
@@ -1069,14 +1042,14 @@ scipy==1.18.1 \
 semchunk==3.2.5 \
     --hash=sha256:75ed88c9d83e6ea53d3504a3dd2297fffca6fb1dd02cdd72a777cd0f3a48f45c
     # via docling-core
-sentence-transformers==6.2.0 \
-    --hash=sha256:9f78fd7632891a639e3d3b72c1d8bd83de8d93849720b69b8fe4bbec6141cf08
+sentence-transformers==6.3.0 \
+    --hash=sha256:9e86298c623d31b5a933bc7fbd699691b7361f7f4f39dcc7479c93cd5f4204fa
     # via -r /tmp/requirements.txt
-sentencepiece==0.2.2 \
-    --hash=sha256:4c9df052933e2d7ab1ff2446282857195a09fa8123ef1ae990d88947e10755fc \
-    --hash=sha256:8690a68f9dac3e4a71502447a82810bd02f1b812dcf9bf577270c16f44c60ac0 \
-    --hash=sha256:8f1ecf51b93cbfba4d2f96108fc91a96c8b7e7bfb448a7cb8ba2958c9038c8f1 \
-    --hash=sha256:a7ed7b1d12e95608e5db7dfe25ae4184ed84b4da469f39a1cf94c24bfb42138a
+sentencepiece==0.2.3 \
+    --hash=sha256:60370f8dde48a53f6ed955154eff8a77589b4dd4a9e3727a55dd10f3a812ba1f \
+    --hash=sha256:d1580e277ea8455cb912d66084071efd1e973c95a072d462647fc7bf5a4dc511 \
+    --hash=sha256:e7de29d6d0e4eecb632cf3a15d99ee37851e240ad0d7643d5c45e6c5c8c1d33d \
+    --hash=sha256:f38b573492160af8387bd5d4e9a33daa752e5040c041f6352afc911dd44490a9
     # via -r /tmp/requirements.txt
 setuptools==84.2.1 \
     --hash=sha256:36ef5cc277e2e4d09f5bc43a619ac2bd1511439a4983fab408ea16a179b073d9
@@ -1093,7 +1066,6 @@ shellingham==1.5.4 \
 six==1.17.0 \
     --hash=sha256:d0fea194c3813bd785de9ec350864656a5566f5be278f314794963f831649051
     # via
-    #   markdownify
     #   python-dateutil
     #   rapidocr
 sniffio==1.3.1 \
@@ -1102,19 +1074,19 @@ sniffio==1.3.1 \
     #   anthropic
     #   google-genai
     #   openai
-soupsieve==3.0.4 \
-    --hash=sha256:bb0b97f3270bec0c09c2d5cc4b000a2accbd29219191b2184bd0e74602b61ec3
+soupsieve==4.1.4 \
+    --hash=sha256:3b3fbd491e2d65f3bd13272542ecd36ade24e6f80e891ee4b08f44a7b7988efb
     # via beautifulsoup4
-sqlalchemy==2.1.6 \
-    --hash=sha256:1a2ba3aebc25bf172f8bd526ba971c842552a6b39a85ff0282d34987a84dd48a \
-    --hash=sha256:c9f7aba6e216f6e0009444f4161f8b32eab70187b0466e5a5a7f88fc25e98083 \
-    --hash=sha256:e01bd21545ba018afdfba955d1e2f61cd436e523eae5664f1f516df0bec331ba \
-    --hash=sha256:ebd618e13bdf9d7e6b193a54c1c08d0957faa9d7df35149657e7a83795c2c1d1
+sqlalchemy==2.1.10 \
+    --hash=sha256:00a2e338c179f2d041587c5f8a0695a8529be886b6968980647b49ab60af6ee7 \
+    --hash=sha256:276932aa07cc07d48e366b9f5e183bbdb378dc3643ffe984666b76fae2b2415e \
+    --hash=sha256:b824579ad4f1bec50847f09b2a7bb95a2694428c4f080817b8234bced17486db \
+    --hash=sha256:e27dfd2533114b4ca66024e5de60c4d034e67ae23f0897cda38a0d249fa5d964
     # via
     #   -r /tmp/requirements.txt
     #   ogx
-sse-starlette==3.6.0 \
-    --hash=sha256:b16eb0db124fbe4d2570c2c24ad6198751cd758a97f6b85499a377e86e6f0d12
+sse-starlette==3.7.1 \
+    --hash=sha256:f05882a0aab9c9567d559b08ecd5037287d696bf701759072f3d4123d280b2ec
     # via mcp
 starlette==1.10.0 \
     --hash=sha256:eb469c1350344a5732ad0094fab503e12e1fe4aa70237a7797e64d3299604bc4
@@ -1139,8 +1111,8 @@ termcolor==3.3.0 \
     # via
     #   fire
     #   ogx
-threadpoolctl==3.7.0 \
-    --hash=sha256:2d7bfbff745d1b29e660e2de3de315b0f3aac2ab97740d33dbb828b69cbf87b1
+threadpoolctl==3.8.0 \
+    --hash=sha256:7ba3c0202a827a3befecf72853010e974cfa0a19941947a4a4b636cceb9bd2e3
     # via scikit-learn
 tiktoken==0.14.0 \
     --hash=sha256:8ba3d931d993919909d9bc1cb0a1a432f678a2de5c3ff2901aa12cf170e08212 \
@@ -1157,11 +1129,19 @@ tokenizers==0.23.3 \
     #   -r /tmp/requirements.txt
     #   sentence-transformers
     #   transformers
+tomlkit==0.15.3 \
+    --hash=sha256:ecabba7609b7855da4ed91c2607d0e6b4d6bc32830ca082e29882a2b5f65a7b8
+    # via kernels
 torch==2.13.0 \
+    --hash=sha256:0a800a88ba09ddd2e842e07ad02820ebf30e84354e3b155f4a1d40a5781d01c9 \
+    --hash=sha256:142fde61ca627e27cd208e446b9291cfbcc2ff19046ffc592f932f7f52b6a2d8 \
     --hash=sha256:2a04ad8ab85fbeeac8463915f8e070949a9f98bd7630601af8b6955ee1fe0f4d \
+    --hash=sha256:4903c3a021790942a218c0ececb7444dbfbd9bb80671eebda9cf1661af6f23f6 \
     --hash=sha256:71282ac1697262d0ae57dbc9b3877d1dfe783414fe38a6b19a8e334927fa9692 \
     --hash=sha256:8a6ea722d77aecdcb3af8daf3d505419160281c81524fd0599dac13bdfa9a0d1 \
     --hash=sha256:97ce14be01501f66257b84875af54124a510869d742163c2cb66e7fdc3bd2bd5 \
+    --hash=sha256:a7eb5e5bafabb228b2eae3bfa9eff784736455dd88ef098d32c2b1a9ec57753f \
+    --hash=sha256:cbf44ac2b35a23a91a3e1355b38d73c7e7dd5a0b929869acfb200770ed381ccb \
     --hash=sha256:cfc35cf3b57b501b890a838bcdc7b7324195e047e92488f1faf9a8c8cbd402a7
     # via
     #   -r /tmp/requirements.txt
@@ -1202,18 +1182,18 @@ tqdm==4.70.1 \
     #   semchunk
     #   sentence-transformers
     #   transformers
-transformers==5.22.1 \
-    --hash=sha256:3ffa799d931837c55f41a586b24a9fb1d2a6a6173764d9f5614744a4b5b2503e
+transformers==5.26.0 \
+    --hash=sha256:b4bca44fc6932c24696d6e627ec8696eb527df4507f44da40de254581e526ae2
     # via
     #   -r /tmp/requirements.txt
     #   docling-core
     #   docling-ibm-models
     #   sentence-transformers
-tree-sitter==0.26.0 \
-    --hash=sha256:0d5e2705f562bdb9c85a8ec74876ed9d3575e170ee6bdc07900acae192714644 \
-    --hash=sha256:1c5df2d9473f6def364b755014b6d49c7aabbcf278ad63d0ca8335ffbf4fe624 \
-    --hash=sha256:a5c48d35fdab723e3f072ae5d8280847893a677abc2795b04b1329b46f3dabfa \
-    --hash=sha256:a805a6b69ab5988233bb7d274de678c7a2d8d9d83fbb686cace3a542d1f452ec
+tree-sitter==0.26.1 \
+    --hash=sha256:5c75b18d9a77d9c703a1d5c288ba1d14d3f01c7680bb88626c7f054a1d533211 \
+    --hash=sha256:77bf87d34ab095cfae09ce1734af6ec5e07f22c4f8c8ab596bb41339b7a528e1 \
+    --hash=sha256:9aeb111b67f7a84219ca92d340e94e9375f8ce4809b3577085ee78339da99d6e \
+    --hash=sha256:b48e7895bf92982e8fc8241de08f2f1b50b3b0f68da3363cf832c14c66399738
     # via docling-core
 tree-sitter-c==0.24.2 \
     --hash=sha256:176d3b3f9f42427a60f9957f9afd488eb6ebbb9c0ab1ed7d818fb5b2833c93a7 \
@@ -1256,10 +1236,6 @@ typing-extensions==4.16.0 \
     # via
     #   anthropic
     #   anyio
-    #   azure-ai-contentunderstanding
-    #   azure-ai-documentintelligence
-    #   azure-core
-    #   azure-identity
     #   beautifulsoup4
     #   docling-core
     #   fastapi
@@ -1267,6 +1243,7 @@ typing-extensions==4.16.0 \
     #   grpcio
     #   httpx2
     #   huggingface-hub
+    #   jwcrypto
     #   mcp
     #   openai
     #   opentelemetry-api
@@ -1287,8 +1264,8 @@ typing-extensions==4.16.0 \
     #   starlette
     #   torch
     #   typing-inspection
-typing-inspection==0.4.4 \
-    --hash=sha256:b6eb66af055e575c1a9d77cce4dbc972399c9de3fbcacdae65e35d03c25a6cee
+typing-inspection==0.4.5 \
+    --hash=sha256:415132ec4513cb1df2c041d6ac7b5a9540b8f1a8c53a83df4518a9bed7c96ca7
     # via
     #   fastapi
     #   mcp
@@ -1300,8 +1277,8 @@ urllib3==2.8.0 \
     #   botocore
     #   qdrant-client
     #   requests
-uvicorn==0.54.0 \
-    --hash=sha256:eaa39c36fbbe4eed3442f8aa762c37be8f0302d4cbd707cbfec2e8773b3bc5b9
+uvicorn==0.55.0 \
+    --hash=sha256:a635d8c27e97c94cf6af5043c21ec61b87fbd2e925557dad7fdb43524001aa6d
     # via
     #   -r /tmp/requirements.txt
     #   mcp
@@ -1338,15 +1315,15 @@ wrapt==2.5.2 \
 xlrd==2.0.2 \
     --hash=sha256:d523fcc5835e312dadc8e0bafbb639c7396c50d97fa2b67282d50417aed7c28a
     # via markitdown
-xlsxwriter==3.3.1 \
-    --hash=sha256:cad57434012b4f854ab5cfd4d22bd72f3dc6263b21029c2b92e8dc4d96ea2ac7
+xlsxwriter==3.3.5 \
+    --hash=sha256:722085e88a6bb86e9160a7cc46781e7bcbcf0176070a661f9ac76f329e583dcf
     # via python-pptx
-youtube-transcript-api==1.2.4 \
-    --hash=sha256:e6cc8657eedae782b337950160e9f8c72b67cfcba52d80bf7a0ad919fb005efd
+youtube-transcript-api==1.2.6 \
+    --hash=sha256:46d287397cff6cb3195f8f9cf6845426d66cc441a893bfb6ca2d1fa06a71593f
     # via markitdown
-zstandard==0.25.0 \
-    --hash=sha256:7a6269e04ae9d86d74e6893f3abc027ce7ec4a25803122e67fb19746921f8db2 \
-    --hash=sha256:92d3b37a325a245a3fc786a1a11032953b3dfeca4913c77e6648a6299d295718 \
-    --hash=sha256:93ecfcca909d0e47d47a1fb4937665faadc11ba0ff1dbd66839252a2e0f1afab \
-    --hash=sha256:d88b8b1f2b73a5792fa31fd72b84dad3020c63a966e6b1e0cb52972be8803bdf
+zstandard==0.26.0 \
+    --hash=sha256:4d93713b56d2d11bb91d60080e3ef319b1076ec91dc2d2fdf576844a6e711063 \
+    --hash=sha256:51a94fdf4e666ffbe7f43db613c956fe57d89e9c793a15fab44fe70154684520 \
+    --hash=sha256:c10d753aba450af391aacc284d294b5831e16097a248cd2083b2916f3459e14f \
+    --hash=sha256:dba4383f776f296f0463b1d07726239455d319378a018b1e125bc3326db26805
     # via ogx
