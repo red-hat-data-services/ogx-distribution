@@ -1626,9 +1626,9 @@ mail-parser==4.10.0 \
     --hash=sha256:2099f2620462342effe87aea7c6062cb87ddf8bdd05f1f718d5315d4476a4b75 \
     --hash=sha256:8c6939e83d9b7d3fc153720fc49d876534de4a5d40bfee06730ef173052496f2
     # via docling-slim
-mammoth==1.13.0 \
-    --hash=sha256:b359bee7bc00caba47dacc64286928133dd947917bab852eea01d0c8d8997296 \
-    --hash=sha256:dd7629fa9d0a5e82207b3f481a9dcb8308fb43f6206258e062f11121efba9991
+mammoth==1.13.1 \
+    --hash=sha256:a3f3b8e91922f3ab29b231e56df7be4a42c5a3069c603200fa3f324e02e11e70 \
+    --hash=sha256:adfcdd5c9a47117f00738ad1bedeba4f6500c0088b02b06d41380a5c8c8b4a91
     # via markitdown
 markdown-it-py==4.3.0 \
     --hash=sha256:7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa \
