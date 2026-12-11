@@ -703,9 +703,9 @@ docling==2.150.0 \
     --hash=sha256:6a3aeddd8fbf43732fae1fb65208141470bc7215d34dbb58dd78ae05cbe26739 \
     --hash=sha256:beac71791c1eba7e1e5ef423d11ff8026887c8cae8643d99d055d447c476b662
     # via -r /tmp/requirements.txt
-docling-core==2.106.0 \
-    --hash=sha256:6d7615f7e8e50593239f5dc87a769badc4e3ef5d9753b0a08585e185ba0d7b7f \
-    --hash=sha256:bad9feb0c33184ad53951ae74c3d3f01e18291f9bdc60beecfb61f2e4e3d790a
+docling-core==2.110.0 \
+    --hash=sha256:2f16100582f6abc4d8407acb8101471223288c6f3a2730f507ef529d2e4136b8 \
+    --hash=sha256:3b3f0862d40e1621c50e2294fcdc439f7cd1360798745ba2582a6b5176973f8d
     # via
     #   docling-parse
     #   docling-slim
