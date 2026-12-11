@@ -4083,9 +4083,9 @@ tqdm==4.70.1 \
     #   semchunk
     #   sentence-transformers
     #   transformers
-transformers==5.20.2 \
-    --hash=sha256:080871e061546d720be57f5846fce426f46b44d61574907cc7404c2cba49d180 \
-    --hash=sha256:7ae75dbc1fb3922aff1b6c97b9e5479d6cf26fd86a8866bfb71324190479f807
+transformers==5.27.0 \
+    --hash=sha256:ce1887eb0c67d2d2a9fb7638c3f979a4b0619845ac9343a88a0c3bf7068d3b84 \
+    --hash=sha256:e01dad916e1ac27a24b7d2c3559baf41ed43bfa47541d414fb58fabbe14243dc
     # via
     #   -r /tmp/requirements.txt
     #   docling-core
