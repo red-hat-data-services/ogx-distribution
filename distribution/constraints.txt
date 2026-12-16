@@ -11,7 +11,8 @@ pyarrow==25.0.0
 # The RHAI index does not contain PPC wheel builds for hf-xet==1.6.0
 hf-xet==1.5.2
 # CVE-2026-114605: dns.name.from_wire_parser() excessive CPU use
-dnspython>=2.9.0
+# CVE-2026-128089: WKS-record service number DoS in zone from_text() parser
+dnspython>=2.9.2
 # CVE-2026-112940: filelock ReadWriteLock symlink race condition
 filelock>=4.2.1
 # CVE-2026-126190/CVE-2026-126191: soupsieve polynomial DoS in descendant combinator and ReDoS in selector compilation
