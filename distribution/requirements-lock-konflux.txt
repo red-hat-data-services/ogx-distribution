@@ -134,8 +134,8 @@ dill==0.4.1 \
 distro==1.9.0 \
     --hash=sha256:e76c1bcd413a800244e5719cda5e981e6890b1f9ac2e6d7d8bb4e6e9fcb1299e
     # via google-genai
-dnspython==2.9.0 \
-    --hash=sha256:6ab823c92af08a1b8da9b2e8f78a5b933d92687453beb8d3c5990adf4a254f5f
+dnspython==2.9.2 \
+    --hash=sha256:9c1e48e9aad03f5cef6bc24c4f56731351e54696cc4b46a61f46baba39d81b56
     # via
     #   -c distribution/constraints.txt
     #   pymongo
