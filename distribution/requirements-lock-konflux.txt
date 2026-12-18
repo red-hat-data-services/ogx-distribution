@@ -66,6 +66,7 @@ boto3==1.43.122 \
 botocore==1.43.122 \
     --hash=sha256:c93126155826c2942b1ba2a482423cc70e79a987ad9607a1bf2d9a5348e83759
     # via
+    #   -c distribution/constraints.txt
     #   boto3
     #   s3transfer
 cachetools==7.1.4 \
