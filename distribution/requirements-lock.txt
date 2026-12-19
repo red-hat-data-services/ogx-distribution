@@ -2599,9 +2599,9 @@ polyfactory==3.5.0 \
     --hash=sha256:2051105650e82ea7046afbab9ad4a7bf579fb6fd80ef65a51a7feaef3396d278 \
     --hash=sha256:78a1e4cf8f317be7da7c111d661f39db35080ec9c12b8df7c01dfbbc1c17250f
     # via docling-slim
-portalocker==4.4.2 \
-    --hash=sha256:7ac85bb2aa3c7873bf2ac72586fc6154afa4671ac786994a16617a6b7ccb3e5e \
-    --hash=sha256:e661b91af34fc1806740f8e0e42990fe55cd85cbae55675ac48a400a9656a51b
+portalocker==4.5.0 \
+    --hash=sha256:80a98b111507da89685729816248e2d52e29fa78fd2523ae1b64b55817690fce \
+    --hash=sha256:a7155dbbf4b07379980cc01bd2cd367bbb5fcf9646703cd9193ed364a9730c1a
     # via qdrant-client
 prometheus-client==0.26.0 \
     --hash=sha256:04a91bcf94e2cf74a44a1a874d651a2e853ed354b6e822f3b7487751465d5c2b \
