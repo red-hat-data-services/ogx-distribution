@@ -747,9 +747,11 @@ opentelemetry-semantic-conventions==0.66b2 \
     #   opentelemetry-instrumentation-wsgi
     #   opentelemetry-sdk
     #   opentelemetry-util-genai
-opentelemetry-util-genai==1.3b0 \
-    --hash=sha256:2885cab4c6a69312114245cdbf390143768fbc8df08a1d7f7306bedab31db774
-    # via opentelemetry-instrumentation-openai-v2
+opentelemetry-util-genai==1.1b0 \
+    --hash=sha256:e3f73b0d8db2aea114921a9271546f1aecaac6dfcb5fe5da869e7d8f88b78b8f
+    # via
+    #   -c distribution/constraints.txt
+    #   opentelemetry-instrumentation-openai-v2
 opentelemetry-util-http==0.66b2 \
     --hash=sha256:dfe29487765cac58e3bafb35c901b1eb186471af6fd7124f9c33e6c7d7d8580b
     # via
