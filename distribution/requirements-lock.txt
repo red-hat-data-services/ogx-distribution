@@ -3165,9 +3165,9 @@ pyyaml==6.0.3 \
     #   omegaconf
     #   rapidocr
     #   transformers
-qdrant-client==1.19.1 \
-    --hash=sha256:8f1d851a8463ce8cc11cf39ed8a9c9fb4b5f9de60e9a096ff56da42d1f074907 \
-    --hash=sha256:fca1a96c3f90f5fff853f6ee6877838a5768a04c963df9891a655a63313af8a0
+qdrant-client==1.21.0 \
+    --hash=sha256:c840b198551a32cc74dcb59392b30c6d5436cf3abce2938e55ff033e4570188d \
+    --hash=sha256:d3230b84d9fbee48fe11f66d57d2d6188182dda4e4f3db7c8e9fea3293a42cc3
     # via -r /tmp/requirements.txt
 rapidocr==3.10.0 \
     --hash=sha256:2fc34e26cd0f48514804a94f8832283039c7334076bff60768b1fed9ad068050
