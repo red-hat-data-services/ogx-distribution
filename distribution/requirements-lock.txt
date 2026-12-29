@@ -3409,9 +3409,9 @@ sqlalchemy==2.0.51 \
     # via
     #   -r /tmp/requirements.txt
     #   ogx
-sse-starlette==3.4.6 \
-    --hash=sha256:56217ab4c9a9f9c5db7b21e08732d3e7c2b807f45231ad23de0551a24c4a41f6 \
-    --hash=sha256:725f8a1bd6d26ae1b2c9610c0ef5065dfdd496f3988d28adcf8c4b49dc25c627
+sse-starlette==4.0.3 \
+    --hash=sha256:bc6cd3ba338313a10e4c44329e4ae1382d95e86bc6ea1349db3c390eef033384 \
+    --hash=sha256:e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4
     # via mcp
 starlette==1.3.1 \
     --hash=sha256:05d0213193f2fbaae60e2ecb593b4add4262ad4e46536b54abe36f11a71724e0 \
