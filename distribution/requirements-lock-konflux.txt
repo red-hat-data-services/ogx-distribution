@@ -273,8 +273,8 @@ hpack==4.2.0 \
 httpcore==1.0.9 \
     --hash=sha256:fc0ea63671089523efc6fe94ec49d0b10c9660460cbca6172fc972c1c5f9c0ac
     # via httpx
-httpcore2==2.16.0 \
-    --hash=sha256:47f54674cd5f79e597770bb40ecd3e97ecc56e0a67e2f6724b608806bb63ddaf
+httpcore2==2.18.1 \
+    --hash=sha256:be941c31c30061ea57e65845bd8de0e2d2ef2d9c0c7ee9f047f613fc10356e80
     # via httpx2
 httpx==0.28.1 \
     --hash=sha256:40b3fef8650d88ced417b05b236427596a6da9117b0f64ef5b0a5d548d20addb
@@ -289,8 +289,8 @@ httpx==0.28.1 \
 httpx-sse==0.4.3 \
     --hash=sha256:e163972748a0d3dcc718803a47bfad40fa1fa5a554d192f60ba685163ab2162a
     # via mcp
-httpx2==2.16.0 \
-    --hash=sha256:e049ee60607670f3ef90100460c07e041ed94ec015b76cc551e775a8f5e54e2f
+httpx2==2.18.1 \
+    --hash=sha256:24ec4772ab7fcb9a3198019d985e69c92aaa0b616dea646f38bb72b379794d2c
     # via
     #   anthropic
     #   openai
