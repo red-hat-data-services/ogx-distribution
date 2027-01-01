@@ -2253,9 +2253,9 @@ pluggy==1.6.0 \
     --hash=sha256:7dcc130b76258d33b90f61b658791dede3486c3e6bfb003ee5c9bfb396dd22f3 \
     --hash=sha256:e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746
     # via docling-slim
-polyfactory==3.3.0 \
-    --hash=sha256:237258b6ff43edf362ffd1f68086bb796466f786adfa002b0ac256dbf2246e9a \
-    --hash=sha256:686abcaa761930d3df87b91e95b26b8d8cb9fdbbbe0b03d5f918acff5c72606e
+polyfactory==3.5.1 \
+    --hash=sha256:40eba4bce135d2275145ca4ecfce435a8be12eafcc1ad45dc7598ba4841df945 \
+    --hash=sha256:ff70aea2727aab03a2afd2fbd657f83f034096dc7fb5c3e4d60d559200bc58c5
     # via docling-slim
 portalocker==3.2.0 \
     --hash=sha256:1f3002956a54a8c3730586c5c77bf18fae4149e07eaf1c29fc3faf4d5a3f89ac \
